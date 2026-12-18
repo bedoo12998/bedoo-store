@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090812">
+<title>BEDOO STORE | الأفضل بالسعر الأرخص!</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#090812;--panel:#12101d;--panel2:#191528;--purple:#9b5cff;--purple2:#6e35d8;--text:#f7f3ff;--muted:#aaa2bc;--line:#2b243d;--green:#25d366}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#29144b 0,transparent 38%),var(--bg);color:var(--text);font-family:'Cairo',sans-serif}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#090812df;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;font-size:23px;letter-spacing:1px}.brand span{color:var(--purple)}.navlinks{display:flex;gap:26px;color:#d2cadd;font-size:14px}.navlinks a:hover{color:#c69bff}.navcta,.btn{border:0;border-radius:12px;padding:11px 18px;background:linear-gradient(120deg,var(--purple),var(--purple2));color:white;font-weight:800;cursor:pointer;box-shadow:0 8px 24px #8b4cff30}
+.hero{padding:76px 0 62px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;min-height:480px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#d5baff;background:#9b5cff1c;border:1px solid #9b5cff55;border-radius:30px;padding:7px 13px;font-size:13px;font-weight:700}.hero h1{font-size:clamp(38px,5vw,64px);line-height:1.2;margin:20px 0 14px;font-weight:900}.hero h1 em{font-style:normal;color:#b98bff;text-shadow:0 0 35px #a45cff55}.hero p{color:var(--muted);line-height:2;font-size:16px;max-width:570px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn.secondary{background:#ffffff0a;border:1px solid var(--line);box-shadow:none}.hero-art{height:330px;border-radius:30px;border:1px solid #a76bff55;background:radial-gradient(circle at 50% 45%,#6425b9 0,#24113e 35%,#100d1c 72%);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 25px 90px #7d39db22}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #c69bff55;border-radius:50%;width:260px;height:260px;transform:rotateX(65deg)}.hero-art:after{width:340px;height:340px}.controller{font-size:112px;filter:drop-shadow(0 15px 25px #0009);z-index:1}.art-tag{position:absolute;bottom:22px;background:#0b0816c9;border:1px solid #ffffff25;padding:8px 15px;border-radius:30px;font-size:12px;color:#e5d5ff}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 auto 70px}.trust div{background:#ffffff06;border:1px solid var(--line);padding:17px;border-radius:15px;text-align:center;color:#d8d0e5;font-size:14px}.trust b{display:block;color:#fff;font-size:16px;margin-bottom:3px}
+section{padding:36px 0 62px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:23px}.section-head h2{font-size:29px;margin:0}.section-head p{color:var(--muted);margin:5px 0 0;font-size:14px}.search{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 15px;color:white;width:min(280px,100%);outline:none}.search:focus{border-color:var(--purple)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 22px}.filter{background:#ffffff08;border:1px solid var(--line);color:#d8d0e5;padding:8px 15px;border-radius:30px;cursor:pointer;font-size:13px}.filter.active,.filter:hover{background:#8d4be833;border-color:#a66aff;color:#e7d6ff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product{background:linear-gradient(155deg,#191427,#100e19);border:1px solid var(--line);border-radius:19px;padding:19px;transition:.2s;min-height:220px;display:flex;flex-direction:column}.product:hover{transform:translateY(-4px);border-color:#8751c8;box-shadow:0 15px 35px #0005}.prod-icon{height:54px;width:54px;border-radius:15px;display:grid;place-items:center;background:#9b5cff20;font-size:27px;margin-bottom:13px}.product h3{margin:0 0 5px;font-size:17px}.product p{margin:0;color:var(--muted);font-size:13px;line-height:1.8}.prod-bottom{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:17px}.price{font-size:13px;color:#c8a7ff;font-weight:800}.small-btn{border:1px solid #8751c8;background:#8c4de822;color:#e9d8ff;border-radius:10px;padding:8px 12px;cursor:pointer;font-size:12px;font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{border:1px solid var(--line);background:var(--panel);padding:22px;border-radius:17px}.step strong{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:#8e4fe833;color:#d5b6ff;margin-bottom:12px}.step h3{margin:0 0 6px}.step p{color:var(--muted);font-size:13px;line-height:1.8;margin:0}
+.contact{background:linear-gradient(110deg,#24113d,#130e20);border:1px solid #7441aa;border-radius:23px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:20px}.contact h2{margin:0 0 5px}.contact p{color:#c1b4d1;margin:0;font-size:14px}.whatsapp{background:var(--green);color:#07140b;padding:12px 18px;border-radius:12px;font-weight:900;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot b{color:white}
+.mobile-menu{display:none}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{height:245px}.navlinks{display:none}.grid{grid-template-columns:repeat(2,1fr)}.trust{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.section-head{align-items:stretch;flex-direction:column}.search{width:100%}}
+@media(max-width:520px){.nav{height:66px}.brand{font-size:20px}.navcta{padding:9px 12px;font-size:12px}.hero{gap:25px}.hero h1{font-size:39px}.hero p{font-size:14px}.grid{grid-template-columns:1fr}.product{min-height:190px}.contact{align-items:flex-start;flex-direction:column}.controller{font-size:90px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span>BEDOO</span> STORE</a>
+<nav class="navlinks"><a href="#products">المنتجات</a><a href="#how">طريقة الطلب</a><a href="#contact">تواصل معنا</a></nav>
+<div style="display:flex;gap:8px;align-items:center"><a class="navcta" href="#products">تسوق دلوقتي</a><button class="small-btn" id="adminOpen" type="button">الإدارة</button></div>
+</div></header>
+<main>
+<div class="wrap">
+<section class="hero">
+<div>
+<span class="eyebrow">✦ عالم الجيمينج في مكان واحد</span>
+<h1>كل اللي بتحبه<br>في <em>مكان واحد.</em></h1>
+<p>اشتراكات وألعاب وشحن رقمي بأسعار تنافسية. اختار اللي محتاجه وابعتلنا طلبك بسهولة على واتساب.</p>
+<div class="hero-actions"><a class="btn" href="#products">اكتشف المنتجات</a><a class="btn secondary" href="#contact">تواصل معانا</a></div>
+</div>
+<div class="hero-art"><div class="controller">🎮</div><div class="art-tag">BEDOO STORE • GAMING LUXURY</div></div>
+</section>
+<div class="trust"><div><b>⚡ طلب سهل وسريع</b>اطلب في خطوات بسيطة</div><div><b>🎮 منتجات رقمية</b>ألعاب واشتراكات وشحن</div><div><b>💬 دعم على واتساب</b>متابعة مباشرة لطلبك</div></div>
+
+<section id="products">
+<div class="section-head"><div><h2>اختار منتجك</h2><p>تصفح الأقسام وابعت استفسارك أو طلبك.</p></div><input class="search" id="search" placeholder="🔎 دور على منتج..." aria-label="ابحث عن منتج"></div>
+<div class="filters" id="filters">
+<button class="filter active" data-cat="all">الكل</button>
+<button class="filter" data-cat="ps">PlayStation</button>
+<button class="filter" data-cat="games">الألعاب</button>
+<button class="filter" data-cat="cards">كروت وشحن</button>
+<button class="filter" data-cat="social">خدمات سوشيال</button>
+<button class="filter" data-cat="other">اشتراكات ترفيهية</button>
+</div>
+<div class="grid" id="grid">
+<article class="product" data-cat="ps" data-name="اشتراكات بلايستيشن بلس essential extra deluxe"><div class="prod-icon">🎮</div><h3>PlayStation Plus</h3><p>Essential وExtra وDeluxe باختيارات مختلفة حسب احتياجك.</p><div class="prod-bottom"><span class="price">اسأل عن السعر</span><button class="small-btn" data-product="اشتراك PlayStation Plus">اطلب الآن</button></div></article>
+<article class="product" data-cat="games" data-name="ألعاب ps4 ps5 games"><div class="prod-icon">🕹️</div><h3>ألعاب PS4 & PS5</h3><p>اختار لعبتك المفضلة واسأل عن النسخ المتاحة.</p><div class="prod-bottom"><span class="price">اسأل عن السعر</span><button class="small-btn" data-product="ألعاب PS4 وPS5">اطلب الآن</button></div></article>
+<article class="product" data-cat="cards" data-name="psn cards كروت بلايستيشن امريكي اماراتي"><div class="prod-icon">💳</div><h3>PSN Cards</h3><p>كروت PlayStation لمتاجر ومناطق مختلفة.</p><div class="prod-bottom"><span class="price">اسأل عن السعر</span><button class="small-btn" data-product="PSN Cards">اطلب الآن</button></div></article>
+<article class="product" data-cat="games" data-name="fortnite vbucks crew"><div class="prod-icon">🪂</div><h3>Fortnite</h3><p>V-Bucks وFortnite Crew وخدمات اللعبة.</p><div class="prod-bottom"><span class="price">اسأل عن السعر</span><button class="small-btn" data-product="Fortnite V-Bucks / Crew">اطلب الآن</button></div></article>
+<article class="product" data-cat="games" data-name="pubg uc شدات ببجي"><div class="prod-icon">🎯</div><h3>PUBG Mobile</h3><p>شحن UC وخدمات PUBG Mobile.</p><div class="prod-bottom"><span class="price">اسأل عن السعر</span><button class="small-btn" data-product="PUBG Mobile UC">اطلب الآن</button></div></article>
+<article class="product" data-cat="games" data-name="fc ea sports fc fifa"><div class="prod-icon">⚽</div><h3>EA SPORTS FC</h3><p>خدمات ومنتجات FC حسب المتاح.</p><div class="prod-bottom"><span class="price">اسأل عن السعر</span><button class="small-btn" data-product="EA SPORTS FC">اطلب الآن</button></div></article>
+<article class="product" data-cat="social" data-name="tiktok views likes followers تيك توك"><div class="prod-icon">📱</div><h3>خدمات TikTok</h3><p>مشاهدات ولايكات ومتابعين.</p><div class="prod-bottom"><span class="price">اسأل عن السعر</span><button class="small-btn" data-product="خدمات TikTok">اطلب الآن</button></div></article>
+<article class="product" data-cat="social" data-name="instagram followers likes views انستجرام"><div class="prod-icon">📸</div><h3>خدمات Instagram</h3><p>خدمات تفاعل ونمو للحسابات.</p><div class="prod-bottom"><span class="price">اسأل عن السعر</span><button class="small-btn" data-product="خدمات Instagram">اطلب الآن</button></div></article>
+<article class="product" data-cat="other" data-name="netflix shahid yango اشتراكات"><div class="prod-icon">🍿</div><h3>اشتراكات ترفيهية</h3><p>Netflix وShahid وخدمات ترفيهية أخرى.</p><div class="prod-bottom"><span class="price">اسأل عن السعر</span><button class="small-btn" data-product="اشتراكات ترفيهية">اطلب الآن</button></div></article>
+</div>
+<p id="empty" style="display:none;color:var(--muted);text-align:center;padding:25px">مفيش منتجات مطابقة للبحث ده.</p>
+</section>
+
+<section id="how"><div class="section-head"><div><h2>تطلب إزاي؟</h2><p>ثلاث خطوات بسيطة وتكون بدأت طلبك.</p></div></div>
+<div class="steps"><div class="step"><strong>1</strong><h3>اختار المنتج</h3><p>تصفح الأقسام وحدد اللعبة أو الاشتراك اللي محتاجه.</p></div><div class="step"><strong>2</strong><h3>ابعتلنا على واتساب</h3><p>هنأكدلك السعر والتفاصيل والتوفر قبل إتمام الطلب.</p></div><div class="step"><strong>3</strong><h3>أكد واستلم</h3><p>بعد تأكيد التفاصيل والدفع، بنبدأ إجراءات تجهيز طلبك.</p></div></div>
+</section>
+<section id="contact"><div class="contact"><div><h2>جاهز تطلب؟ 💜</h2><p>فريق BEDOO STORE مستني رسالتك على واتساب.</p></div><a class="whatsapp" href="https://wa.me/201288823512" target="_blank" rel="noopener">كلمنا على واتساب ↗</a></div></section>
+</div>
+<div id="adminPanel" style="display:none;position:fixed;inset:0;background:#05040beF;z-index:30;overflow:auto;padding:22px">
+<div style="max-width:720px;margin:35px auto;background:#151122;border:1px solid #64418e;border-radius:20px;padding:22px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><h2 style="margin:0">لوحة إدارة تجريبية</h2><button class="small-btn" id="adminClose">إغلاق ✕</button></div>
+<p style="color:#c1b4d1;line-height:1.9">هذه نسخة تجريبية تحفظ التعديلات على نفس المتصفح فقط (Local Storage). ليست لوحة آمنة أو متزامنة بين الأجهزة، ولا تضع فيها بيانات حساسة. سنربطها لاحقاً بقاعدة بيانات مجانية قبل استخدامها فعلياً.</p>
+<div style="display:grid;gap:10px;margin-top:16px">
+<label>اسم المنتج<input id="newName" class="search" style="display:block;width:100%;margin-top:5px" placeholder="مثال: اشتراك PS Plus"></label>
+<label>وصف المنتج<input id="newDesc" class="search" style="display:block;width:100%;margin-top:5px" placeholder="وصف مختصر"></label>
+<label>القسم<select id="newCat" class="search" style="display:block;width:100%;margin-top:5px"><option value="ps">PlayStation</option><option value="games">الألعاب</option><option value="cards">كروت وشحن</option><option value="social">خدمات سوشيال</option><option value="other">اشتراكات ترفيهية</option></select></label>
+<button class="btn" id="addProduct">إضافة للواجهة التجريبية</button>
+<button class="small-btn" id="resetProducts">إرجاع المنتجات الأصلية</button>
+<p id="adminStatus" style="color:#c9aaff;margin:0"></p>
+</div></div></div>
+</main>
+<footer><div class="wrap foot"><span><b>BEDOO STORE</b> | الأفضل بالسعر الأرخص!</span><span>© 2026 BEDOO STORE — جميع الحقوق محفوظة</span></div></footer>
+<script>
+const search=document.getElementById('search'), cards=[...document.querySelectorAll('.product')], filters=[...document.querySelectorAll('.filter')], empty=document.getElementById('empty');let active='all';
+function update(){let q=search.value.trim().toLowerCase(),shown=0;cards.forEach(c=>{let ok=(active==='all'||c.dataset.cat===active)&&c.dataset.name.includes(q);c.style.display=ok?'flex':'none';if(ok)shown++});empty.style.display=shown?'none':'block'}
+filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));b.classList.add('active');active=b.dataset.cat;update()}));search.addEventListener('input',update);
+document.querySelectorAll('[data-product]').forEach(b=>b.addEventListener('click',()=>{let p=b.dataset.product,msg=`أهلاً BEDOO STORE، محتاج أطلب/أستفسر عن: ${p}. ممكن أعرف السعر والتفاصيل؟`;window.open('https://wa.me/201288823512?text='+encodeURIComponent(msg),'_blank','noopener')}));
+const adminPanel=document.getElementById('adminPanel');
+document.getElementById('adminOpen').addEventListener('click',()=>adminPanel.style.display='block');
+document.getElementById('adminClose').addEventListener('click',()=>adminPanel.style.display='none');
+document.getElementById('addProduct').addEventListener('click',()=>{
+ const name=document.getElementById('newName').value.trim(), desc=document.getElementById('newDesc').value.trim(), cat=document.getElementById('newCat').value;
+ if(!name){document.getElementById('adminStatus').textContent='اكتب اسم المنتج الأول.';return;}
+ const card=document.createElement('article');card.className='product';card.dataset.cat=cat;card.dataset.name=name.toLowerCase();
+ const icon=cat==='ps'?'🎮':cat==='games'?'🕹️':cat==='cards'?'💳':cat==='social'?'📱':'🍿';
+ card.innerHTML=`<div class="prod-icon">${icon}</div><h3></h3><p></p><div class="prod-bottom"><span class="price">اسأل عن السعر</span><button class="small-btn">اطلب الآن</button></div>`;
+ card.querySelector('h3').textContent=name;card.querySelector('p').textContent=desc||'اسألنا عن التفاصيل والتوفر.';
+ card.querySelector('button').addEventListener('click',()=>{const msg=`أهلاً BEDOO STORE، محتاج أطلب/أستفسر عن: ${name}. ممكن أعرف السعر والتفاصيل؟`;window.open('https://wa.me/201288823512?text='+encodeURIComponent(msg),'_blank','noopener')});
+ document.getElementById('grid').prepend(card);document.getElementById('newName').value='';document.getElementById('newDesc').value='';
+ document.getElementById('adminStatus').textContent='اتضاف المنتج للمعاينة الحالية. تنبيه: الإضافة لا تتزامن بين الأجهزة.';
+});
+document.getElementById('resetProducts').addEventListener('click',()=>{location.reload()});
+</script>
+</body></html>
